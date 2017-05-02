@@ -5,7 +5,7 @@ Analysis of medical images is becoming gradually more automated using sophistica
 While PET/CT images provide us with quantitative information, they are highly dependent on each individual patient. For instance, higher stress levels may cause increased activity in the brain, thus taking away possible uptake in the extremities. This information is taken into account by calculating the background uptake in the liver. Tumor to background ratios are calculated by finding the mean of a 3cm diameter sphere in the lower right lobe of the liver. Thus, although changes in both tumor and liver uptake may occur across timepoints, by normalizing tumor to liver uptake, real changes can be assessed. Placing ROI spheres in the liver is a highly tedious task which needs to be performed individually on every scan.
 
 
-**Proposal  **
+**Proposal**  
 
 The goal of this project is to develop a tool which automatically places a 3cm diameter sphere in a patient’s liver using both PET and CT scans. There are several steps to this project. First, to locate and segment the liver using PET images, CT images, or a combination of both. Next, we must locate the proper position to place a sphere, which is typically done in the lower right lobe of the liver. Last, we simply generate a voxelized sphere that is 3cm in diameter and place the center of that sphere over the position found previously.
 

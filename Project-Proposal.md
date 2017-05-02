@@ -5,7 +5,7 @@ Analysis of medical images is becoming gradually more automated using sophistica
 While PET/CT images provide us with quantitative information, they are highly dependent on each individual patient. For instance, higher stress levels may cause increased activity in the brain, thus taking away possible uptake in the extremities. This information is taken into account by calculating the background uptake in the liver. Tumor to background ratios are calculated by finding the mean of a 3cm diameter sphere in the lower right lobe of the liver. Thus, although changes in both tumor and liver uptake may occur across timepoints, by normalizing tumor to liver uptake, real changes can be assessed. Placing ROI spheres in the liver is a highly tedious task which needs to be performed individually on every scan.
 
 
-Proposal  
+**Proposal  **
 
 The goal of this project is to develop a tool which automatically places a 3cm diameter sphere in a patient’s liver using both PET and CT scans. There are several steps to this project. First, to locate and segment the liver using PET images, CT images, or a combination of both. Next, we must locate the proper position to place a sphere, which is typically done in the lower right lobe of the liver. Last, we simply generate a voxelized sphere that is 3cm in diameter and place the center of that sphere over the position found previously.
 
@@ -21,12 +21,16 @@ The presentations for this project will take place at the end of April, allowing
 _Month 1:_
 - Select atlas patient, segment liver, and place 3cm diameter sphere in correct position and prepare test population of about 20 patients (I already have the PET/CT data needed to complete this project through my research in the medical physics department)
 - Experiment with deformable registration tools to locate Isub
-- Identify thresholds needed to find homogeneous liver regions on PET and CT
-_Month 2_
+- Identify thresholds needed to find homogeneous liver regions on PET and CT  
+
+_Month 2_  
+
 - Experiment with liver segmentation tools and edge detection
 - Ensure that registration techniques will allow ROI to be placed in proper region
-- Make sure technique works on at least one patient – if not, reevaluate methods and come up with new solution
-_Month 3_
+- Make sure technique works on at least one patient – if not, reevaluate methods and come up with new solution  
+
+_Month 3_  
+
 - Finish project and run on entire population. Results will be evaluated by visual analysis
 - If I finish early, I plan to apply these techniques to place a 1cm diameter and 2cm height cylinder in the descending aorta. This area is used to measure background uptake in patients with liver disease
 - Present final project and submit website

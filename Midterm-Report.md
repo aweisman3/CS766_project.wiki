@@ -8,4 +8,5 @@ So, instead of implementing an atlas patient for registration purposes, I decide
 
 
 Initially, I was hoping to perform a manual search of the entire patient, but I realized that technique was not very robust. To do this, I was relying on the fact that livers are very large and homogeneous on both the PET and CT scans (see Figure 1). I thus wrote a program to generate a large region of interest and step through the image, calculating different features (e.g. maximum, minimum, interquartile range) within the region depending on my results from how livers behaved in the training population. The results were not successful for large populations of patients. I wanted to create something with a little more robustness, so I decided to instead use machine learning techniques to “learn” the characteristics of the liver. 
-[[/images/midterm_1.png]]
+
+![test](/images/midterm_1.png)
